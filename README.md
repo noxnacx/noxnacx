@@ -58,8 +58,8 @@
 | โปรเจกต์ (Project) | รายละเอียด (Description) | Tech Stack |
 | :--- | :--- | :--- |
 | 🛒 **[POS Sabai System](https://github.com/noxnacx/pos-sabai)** | **ระบบจัดการร้านอาหารและจุดขาย (Point of Sale)**<br>• หน้าจอขายแบบ Touch Screen<br>• ตัดสต็อกสินค้า Real-time<br>• ระบบ Kitchen Display ส่งออเดอร์เข้าครัว | `Laravel` `Vue.js`<br>`Tailwind` `Pinia` |
-| 🎮 **[Nostale Infinity](https://github.com/noxnacx/nostale-website)** | **เว็บไซต์หลักสำหรับ Game Server (CMS)**<br>• ระบบจัดการสมาชิกและเชื่อมต่อข้อมูลเกม<br>• Discord Webhook Integration แจ้งเตือนข่าวสาร<br>• ระบบความปลอดภัยและการจัดการสิทธิ์ | `Laravel` `PostgreSQL`<br>`Discord API` |
-| 📊 **[PEA Smart Dashboard](https://github.com/noxnacx/pea-smart-dashboard)** | **ระบบ Dashboard แสดงผลข้อมูลองค์กร**<br>• Data Visualization แสดงกราฟและสถิติ<br>• ระบบติดตามงาน (Job Tracking)<br>• ออกแบบ UI ระดับ Enterprise | `Laravel` `Vue.js`<br>`Chart.js` |
+| 🎮🔒 **[Nostale Infinity](https://github.com/noxnacx/nostale-website)** | **เว็บไซต์หลักสำหรับ Game Server (CMS)**<br>• ระบบจัดการสมาชิกและเชื่อมต่อข้อมูลเกม<br>• Discord Webhook Integration แจ้งเตือนข่าวสาร<br>• ระบบความปลอดภัยและการจัดการสิทธิ์ | `Laravel` `PostgreSQL`<br>`Discord API` |
+| 📊🔒 **[PEA Smart Dashboard](https://github.com/noxnacx/pea-smart-dashboard)** | **ระบบ Dashboard แสดงผลข้อมูลองค์กร**<br>• Data Visualization แสดงกราฟและสถิติ<br>• ระบบติดตามงาน (Job Tracking)<br>• ออกแบบ UI ระดับ Enterprise | `Laravel` `Vue.js`<br>`Chart.js` |
 
 <br/>
 
@@ -67,13 +67,20 @@
 <summary><b>📂 ดูคลังผลงานอื่นๆ ทั้งหมด (Click to expand)</b></summary>
 <br>
 
-| หมวดหมู่ (Category) | โปรเจกต์ (Project) | รายละเอียด (Description) |
-| :--- | :--- | :--- |
-| **🏢 Management** | **[Meeting Room Booking](https://github.com/noxnacx/meeting-room-booking)** | ระบบจองห้องประชุมออนไลน์ |
-| | **[PEA Smart PM](https://github.com/noxnacx/pea-smart-pm)** | ระบบบริหารจัดการงานบำรุงรักษา |
-| | **[Chiracare](https://github.com/noxnacx/chiracare)** | เว็บแอปพลิเคชันสำหรับงานดูแลสุขภาพ |
-| **📱 Mobile & Edu** | **[QuizForStudy](https://github.com/noxnacx/QuizforStudy)** | แอปพลิเคชันรวมแบบฝึกหัดและการเรียนรู้ |
-| **🌐 Website** | **[Chiangrung Park](https://github.com/noxnacx/Chiangrung-park)** | เว็บไซต์ประชาสัมพันธ์สถานที่ท่องเที่ยว |
+> 🔒 = Private Repository
+
+| หมวดหมู่ (Category) | โปรเจกต์ (Project) | รายละเอียด (Description) | Stack |
+| :--- | :--- | :--- | :--- |
+| **🏢 Management** | **[Meeting Room Booking](https://github.com/noxnacx/meeting-room-booking)** | ระบบจองห้องประชุมออนไลน์ | `Vue` |
+| | **[PEA Smart PM](https://github.com/noxnacx/pea-smart-pm)** | ระบบบริหารจัดการงานบำรุงรักษา | `Vue` |
+| | 🔒 **[Chiracare](https://github.com/noxnacx/chiracare)** | เว็บแอปพลิเคชันสำหรับงานดูแลสุขภาพ | `JavaScript` |
+| | 🔒 **[PEA EA Services](https://github.com/noxnacx/pea-ea-services)** | ระบบบริการสำหรับ PEA | `Vue` |
+| **🤖 Kiosk & IoT** | **[Robot Kiosk Project](https://github.com/noxnacx/robot-kiosk-project)** | ระบบ Kiosk สำหรับ Robot Service | `TypeScript` |
+| | 🔒 **[Smart Parking Monitoring](https://github.com/noxnacx/smart-parking-monitoring)** | ระบบติดตามที่จอดรถอัจฉริยะ | `TypeScript` |
+| | 🔒 **[POS Self Checkout](https://github.com/noxnacx/pos-selfcheckout)** | ระบบ Self-Checkout สำหรับร้านค้า | `TypeScript` |
+| **📱 Mobile & Edu** | 🔒 **[QuizForStudy](https://github.com/noxnacx/QuizforStudy)** | แอปพลิเคชันรวมแบบฝึกหัดและการเรียนรู้ | `Flutter` |
+| **🌐 Website** | **[Chiangrung Park](https://github.com/noxnacx/Chiangrung-park)** | เว็บไซต์ประชาสัมพันธ์สถานที่ท่องเที่ยว | `HTML` |
+| | **[Plaimanas Frontend Test](https://github.com/noxnacx/Plaimanas-frontend-test)** | Frontend Test Project | `CSS` |
 
 </details>
 
@@ -91,7 +98,7 @@
 ---
 
 <div align="center">
-  <p📫 <b>Contact Me:</b> <a href="mailto:nackkrus26@gmail.com">nackkrus26@gmail.com</a></p>
+  <p>📫 <b>Contact Me:</b> <a href="mailto:nackkrus26@gmail.com">nackkrus26@gmail.com</a></p>
   <p>
     <img src="https://img.shields.io/badge/Thanks%20for-Visiting-ff69b4?style=for-the-badge&logo=github" alt="Thanks">
   </p>
