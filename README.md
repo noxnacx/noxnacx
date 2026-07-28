@@ -125,7 +125,6 @@
 ---
 
 <div align="center">
-  <p>📫 <b>Contact:</b> <a href="mailto:nackkrus26@gmail.com">nackkrus26@gmail.com</a></p>
   <p>
     <img src="https://img.shields.io/badge/Thanks%20for-Visiting-ff69b4?style=for-the-badge&logo=github" alt="Thanks">
   </p>
